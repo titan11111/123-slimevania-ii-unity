@@ -1,0 +1,17 @@
+# Slimevania II: Drops of Light — **Unity WebGL**
+
+This repository is **only the Unity WebGL player** for Day 123 (Unity 6000.3.26f1). It is **not** the HTML reference build.
+
+| | Unity (this repo) | HTML reference |
+|---|---|---|
+| **Play (GitHub Pages)** | https://titan11111.github.io/123-slimevania-ii-unity/ | https://titan11111.github.io/123-hikari-no-shizuku-ii/ |
+| **Contents** | `Builds/Web` output (`index.html`, `Build/`, …) | Single-file HTML from day121 |
+| **Source** | [TitanUnity100 `Days/day123`](https://github.com/titan11111/123-hikari-no-shizuku-ii) (Unity project) | day121 `HTML/index.html` |
+
+## Mobile
+
+Open the **Unity** play URL in Safari or Chrome. The lower **30%** of the screen is the touch pad (SNES-style). Use landscape or portrait; the game area stays in the top 70%.
+
+## Local build
+
+From `Days/day123/Project`: **Titan → Build WebGL (GitHub Pages)** or batch `SlimeVania.EditorTools.WebBuild.BuildBatch`. Output: `Days/day123/Builds/Web`.
