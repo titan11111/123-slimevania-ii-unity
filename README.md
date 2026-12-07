@@ -10,7 +10,11 @@ This repository is **only the Unity WebGL player** for Day 123 (Unity 6000.3.26f
 
 ## Mobile
 
-Open the **Unity** play URL in Safari or Chrome. The lower **30%** of the screen is the touch pad (SNES-style). Use landscape or portrait; the game area stays in the top 70%.
+Open the **Unity** play URL in Safari or Chrome. In landscape the controller sits on both sides and the game uses the full screen height (the left and right edges are slightly cropped). In portrait the touch pad is below the game.
+
+## Fonts
+
+M PLUS 1p (© The M+ FONTS Project Authors) and Noto Serif JP (© Adobe) are bundled under the [SIL Open Font License 1.1](https://openfontlicense.org).
 
 ## Local build
 
